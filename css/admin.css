@@ -1,0 +1,138 @@
+body {
+  font-family: "Hiragino Maru Gothic Pro","Meiryo",sans-serif;
+  background: linear-gradient(135deg,#ffd6e8,#e6f0ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.admin-card {
+  background:white;
+  border-radius:24px;
+  padding:32px;
+  width:100%;
+  max-width:900px;
+  box-shadow:0 10px 30px rgba(255,105,180,.25);
+}
+
+.field{
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align:center;
+  color:#c94cef;
+  margin-bottom:24px;
+}
+
+.event-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#fff0f6;
+  padding:16px 20px;
+  border-radius:18px;
+  margin-bottom:12px;
+}
+
+.title {
+  font-size:18px;
+  font-weight:bold;
+  color:#a03bff;
+}
+
+.meta {
+  font-size:14px;
+  color:#888;
+}
+
+.actions {
+  display:flex;
+  gap:12px;
+}
+
+.close-btn {
+  padding:8px 16px;
+  border-radius:999px;
+  border:none;
+  background:#ff5fa2;
+  color:white;
+  cursor:pointer;
+}
+
+.close-btn.closed {
+  background:#aaa;
+}
+
+.excel-btn {
+  padding:8px 16px;
+  border-radius:999px;
+  background:#6b9cff;
+  color:white;
+  text-decoration:none;
+}
+
+.event-row {
+  display:grid;
+  grid-template-columns: 1fr auto;
+  gap:12px;
+  align-items:center;
+}
+
+.info {
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+
+.meta {
+  font-size:13px;
+  color:#666;
+}
+
+.close-btn {
+  transition:.2s;
+}
+
+.close-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.excel-btn:hover {
+  opacity:.85;
+}
+
+select.performance_name {
+  padding:10px 14px;
+  border-radius:12px;
+  border:2px solid #ffd6e8;
+  font-size:15px;
+}
+
+/* =========================
+   ホーム固定ボタン
+========================= */
+.floating-home-btn {
+  display: block;
+  width: 20%;
+  max-width: 280px;
+  margin: 0 auto 12px;
+  font-size: 15px;
+  padding: 12px 0;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  bottom: -56px;
+  background: linear-gradient(135deg, #ff7eb3, #ff65a3);
+  box-shadow: 0 6px 18px rgba(255, 101, 163, 0.5);
+}
+
+.floating-home-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:0 4px 12px rgba(0,0,0,.15);
+}

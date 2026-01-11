@@ -1,0 +1,126 @@
+@charset "UTF-8";
+
+/* =========================
+   基本リセット
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* iOS拡大防止 */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Hiragino Maru Gothic Pro", "Meiryo", sans-serif;
+  background: linear-gradient(135deg, #ffd6ec, #fbefff, #e7f0ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* =========================
+   音符背景
+========================= */
+.music-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.music-bg span {
+  position: absolute;
+  bottom: -10%;
+  font-size: 32px;
+  color: rgba(255, 124, 190, 0.5);
+  animation: floatMusic 18s linear infinite;
+}
+
+.music-bg span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.music-bg span:nth-child(2) { left: 25%; animation-delay: 4s; }
+.music-bg span:nth-child(3) { left: 40%; animation-delay: 8s; }
+.music-bg span:nth-child(4) { left: 55%; animation-delay: 2s; }
+.music-bg span:nth-child(5) { left: 70%; animation-delay: 6s; }
+.music-bg span:nth-child(6) { left: 85%; animation-delay: 10s; }
+
+@keyframes floatMusic {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* =========================
+   メインカード
+========================= */
+.complete-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;   /* ← 重要：広がり防止 */
+  margin: 0 16px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+}
+
+/* =========================
+   テキスト
+========================= */
+h1 {
+  font-size: 17px;
+  color: #ff5fa2;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.complete-message {
+  font-size: 14px; /* iOS拡大防止 */
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.highlight {
+  color: #a855f7;
+  font-weight: bold;
+}
+
+/* =========================
+   ボタン
+========================= */
+.close-btn {
+  display: inline-block;
+  width: 70%;
+  max-width: 280px;
+  font-size: 16px;
+  padding: 12px 0;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff7eb3, #ff65a3);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 6px 18px rgba(255, 101, 163, 0.5);
+}
+
+.close-btn:active {
+  transform: scale(0.98);
+}
+
+/* =========================
+   PC微調整
+========================= */
+@media (min-width: 768px) {
+  .card {
+    padding: 40px 36px;
+  }
+}
